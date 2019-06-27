@@ -1,8 +1,5 @@
 Welcome to the scaledriven-core wiki!
 
-`class Article
-{
-
-}`
+'clsss Article'
 
 This is an example article clsss
